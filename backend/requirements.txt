@@ -1,0 +1,11 @@
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+langchain-community>=0.0.20
+langchain-groq>=0.1.0
+langchain-core>=0.1.0
+langchain-text-splitters>=0.0.1
+faiss-cpu>=1.7.4
+sentence-transformers>=2.5.0
+pypdf>=4.0.0
+python-dotenv>=1.0.0
